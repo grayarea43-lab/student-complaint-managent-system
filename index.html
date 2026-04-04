@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoS CMS — Complaint Management System</title>
+  <meta name="description" content="SoS Complaint Management System — Submit, track and resolve public complaints.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚨</text></svg>">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <!-- Toast notification -->
+  <div id="toast"></div>
+  <!-- App root -->
+  <div id="root"></div>
+
+  <!-- Complaint detail modal -->
+  <div id="modal-overlay">
+    <div id="modal-box"></div>
+  </div>
+
+  <!-- Delete / confirm dialog -->
+  <div class="confirm-overlay" id="confirm-overlay">
+    <div class="confirm-box">
+      <div style="font-size:36px;margin-bottom:12px">⚠️</div>
+      <div id="confirm-title"></div>
+      <div id="confirm-message"></div>
+      <div class="confirm-buttons">
+        <button class="btn btn-ghost" id="confirm-cancel">Cancel</button>
+        <button class="btn btn-danger" id="confirm-ok">Delete</button>
+      </div>
+    </div>
+  </div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
